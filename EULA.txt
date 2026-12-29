@@ -1,0 +1,33 @@
+PPT 工作台 · 最终用户使用许可协议（EULA）
+版本 3.48.0 · 生效日期：2026-12-30
+
+一、许可性质
+本软件（含可执行程序、前端资源包、模板、素材、字体、文档及后续更新，以下统称「本软件」）由作者（以下称「许可方」）保留全部权利。本软件以「成品」形式免费提供下载和本地使用，不转让著作权，也不公开源代码。
+
+二、您可以做的
+1. 在个人或单位电脑上下载、安装、运行本软件，用于制作、编辑、导出演示文稿等正常用途。
+2. 将本软件的官方原始安装包或原始压缩包完整、未经改动地转发给他人（不得收费或用于商业转售）。
+3. 将自己用本软件制作出的作品（PPT、讲稿、PDF、图片等）用于任何合法用途，作品归您自己所有。
+
+三、您不可以做的
+1. 修改、反编译、反汇编、解包、脱壳本软件的任何程序文件（包括但不限于 .exe、_internal、web/_app.dat、integrity.json、安装程序），或绕过、删除完整性校验与授权提示。
+2. 将本软件的全部或部分代码、界面、资源提取出来，用于制作衍生作品、二次分发、出租、出售或对外提供服务。
+3. 删除、遮挡本软件中的版权声明、许可协议与官方发布信息。
+
+四、第三方素材与字体
+本软件内置的模板、背景图、图标、字体等素材，分别遵循其原始开源或免费许可（详见软件内「关于」与素材目录中的说明）。本协议不改变第三方素材原有的许可条件。
+
+五、免责声明
+本软件按「现状」提供，不附带任何明示或默示的担保。因使用或无法使用本软件造成的任何直接或间接损失，许可方不承担责任；请自行备份重要文件。
+
+六、协议终止
+如您违反本协议任一条款，您使用本软件的许可自动终止，应立即停止使用并删除全部副本。
+
+七、其他
+本协议适用中华人民共和国法律。安装、解压或使用本软件，即表示您已阅读并同意本协议全部条款。
+
+────────────────────────────────────────────
+PPT Workbench — End User License Agreement (EULA)
+Version 3.48.0 · Effective 2026-12-30
+
+This software is proprietary. All rights are reserved by the licensor. You may download, install and use the original, unmodified package for personal or internal business use, and you may share the original package unmodified and free of charge. You may NOT modify, reverse engineer, decompile, unpack, repackage, extract code or assets for derivative works, sell, rent, or remove integrity checks and copyright notices. Works you create with the software remain yours. Third-party templates, images, icons and fonts keep their own licenses. The software is provided "AS IS" without warranty of any kind. Installing, extracting or using the software means you accept this EULA.

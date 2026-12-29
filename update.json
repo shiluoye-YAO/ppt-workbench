@@ -1,0 +1,10 @@
+{
+  "latest": "3.48.0",
+  "notes": "3.48.0：成品保护（前端资源包隐藏、启动完整性验签）、EULA；新增讲稿导出 / 提词器 / PDF 提词卡",
+  "url": "https://github.com/shiluoye-YAO/ppt-workbench/releases/latest/download/PPT工作台-发布版.zip",
+  "sha256": "e714e709cbc52257bdac5921d9560ed4399bae37f02c53e7ec5c15dc8346eb6e",
+  "size": 198340162,
+  "at": "2026-12-30 18:00:00",
+  "assets": [],
+  "deltas": []
+}
