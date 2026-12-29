@@ -8,21 +8,21 @@
 
 ## 下载
 
-所有成品都发布在 **[Releases 页面](https://github.com/shiluoye-YAO/ppt-workbench/releases/latest)**：
+所有成品都发布在 **[Releases 页面](https://github.com/shiluoye-YAO/ppt-workbench/releases/latest)**（资源文件使用 ASCII 文件名，避免下载链接被转义）：
 
-| 文件 | 大小 | 说明 |
+| 文件（Releases 资源名） | 大小 | 说明 |
 | --- | --- | --- |
-| `PPT工作台-安装程序-3.48.0.exe` | 约 189.4 MB | 推荐。双击安装，自选目录，自动建桌面 / 开始菜单快捷方式，可在 Windows「应用和功能」里正常卸载 |
-| `PPT工作台-发布版.zip` | 约 189.2 MB | 完整绿色版：含全部背景素材与模板封面，解压即用，不写注册表、不碰用户目录，删文件夹就是卸载 |
-| `PPT工作台-精简版.zip` | 约 143.7 MB | 去掉 42 MB 背景图池的精简绿色版，联网收模板 / 找素材时按需下载 |
+| `PPT-Workbench-Setup-3.48.0.exe` | 约 189.4 MB | 推荐。双击安装，自选目录，自动建桌面 / 开始菜单快捷方式，可在 Windows「应用和功能」里正常卸载 |
+| `PPT-Workbench-Full-3.48.0.zip` | 约 189.2 MB | 完整绿色版：含全部背景素材与模板封面，解压即用，不写注册表、不碰用户目录，删文件夹就是卸载 |
+| `PPT-Workbench-Lite-3.48.0.zip` | 约 143.7 MB | 去掉 42 MB 背景图池的精简绿色版，联网收模板 / 找素材时按需下载 |
 
 系统要求：Windows 10 / 11（64 位）。无需注册、无需登录、无需填写任何账号信息；断网也能出片，联网后可用 AI 写稿（填自己的 API Key，DPAPI 加密存本机）与模板库下载。
 
 校验值（SHA-256）：
 
 ```text
-PPT工作台-发布版.zip   e714e709cbc52257bdac5921d9560ed4399bae37f02c53e7ec5c15dc8346eb6e
-PPT工作台-精简版.zip   cf1344bfc3ee5d9c230aed4872998f5c629d012efe2918bafe64b75f0739ff30
+PPT-Workbench-Full-3.48.0.zip   e714e709cbc52257bdac5921d9560ed4399bae37f02c53e7ec5c15dc8346eb6e
+PPT-Workbench-Lite-3.48.0.zip   cf1344bfc3ee5d9c230aed4872998f5c629d012efe2918bafe64b75f0739ff30
 ```
 
 ## 快速开始
